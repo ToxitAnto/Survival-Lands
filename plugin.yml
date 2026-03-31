@@ -1,0 +1,33 @@
+name: SurvivalLands
+version: ${project.version}
+main: me.ckanto.survivallands.SurvivalLands
+api-version: 1.20
+description: Advanced land claiming system for survival servers.
+authors: [ckanto]
+
+commands:
+  land:
+    description: Main land command.
+    usage: /land <help|claim|unclaim|info|list|trust|untrust|ban|unban|pvp|fly|name|setspawn|spawn|top>
+    aliases: [l, lands]
+  landadmin:
+    description: Admin land command.
+    usage: /landadmin <delete|bypass|reload|info>
+    aliases: [la, ladmin]
+
+permissions:
+  survivallands.land:
+    description: Access to /land commands.
+    default: true
+  survivallands.landadmin:
+    description: Access to /landadmin commands.
+    default: op
+  survivallands.bypass:
+    description: Bypass land protections.
+    default: op
+  survivallands.land.fly:
+    description: Allow fly inside owned lands.
+    default: true
+  survivallands.land.unlimited:
+    description: Claim unlimited chunks.
+    default: op

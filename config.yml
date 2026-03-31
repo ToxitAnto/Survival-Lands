@@ -1,0 +1,50 @@
+settings:
+  max-claims-per-player: 10
+  claim-cost: 0
+  use-economy: false
+  fly-in-own-land: true
+  show-border-particles: true
+  border-particle: VILLAGER_HAPPY
+  chunk-map-symbol-claimed: "&a■"
+  chunk-map-symbol-yours: "&b■"
+  chunk-map-symbol-trusted: "&e■"
+  chunk-map-symbol-free: "&8□"
+
+messages:
+  prefix: "&8[&6Lands&8] "
+  land-claimed: "&aTerritorio reclamato con successo!"
+  land-unclaimed: "&cTerritorio liberato."
+  land-already-claimed: "&cQuesto chunk è già reclamato!"
+  land-not-yours: "&cNon sei il proprietario di questa land!"
+  land-not-claimed: "&cQuesto chunk non è reclamato."
+  max-claims-reached: "&cHai raggiunto il limite massimo di chunk reclamabili!"
+  player-not-found: "&cGiocatore non trovato."
+  player-trusted: "&aGiocatore aggiunto alla whitelist."
+  player-untrusted: "&cGiocatore rimosso dalla whitelist."
+  player-banned: "&cGiocatore bannato dalla land."
+  player-unbanned: "&aGiocatore sbannato dalla land."
+  player-already-trusted: "&cQuesto giocatore è già nella whitelist."
+  player-not-trusted: "&cQuesto giocatore non è nella whitelist."
+  player-already-banned: "&cQuesto giocatore è già bannato."
+  player-not-banned: "&cQuesto giocatore non è bannato."
+  cannot-trust-yourself: "&cNon puoi aggiungere te stesso."
+  cannot-ban-owner: "&cNon puoi bannare il proprietario."
+  no-permission: "&cNon hai i permessi per farlo."
+  land-enter: "&7Sei entrato nella land di &e{owner}&7."
+  land-leave: "&7Hai lasciato la land di &e{owner}&7."
+  land-pvp-on: "&cPvP abilitato nella tua land."
+  land-pvp-off: "&aPvP disabilitato nella tua land."
+  land-fly-on: "&aVolo abilitato nella tua land."
+  land-fly-off: "&cVolo disabilitato nella tua land."
+  land-name-set: "&aNome land aggiornato: &e{name}"
+  land-spawn-set: "&aSpawn della land impostato."
+  land-teleport: "&aTeleport alla land di &e{owner}&7."
+  land-no-spawn: "&cQuesta land non ha uno spawn impostato."
+  banned-from-land: "&cSei bannato da questa land!"
+  protected-land: "&cQuesta zona è protetta!"
+  reload-done: "&aConfigurazione ricaricata."
+  help-header: "&8&m----&r &6&lSurvivalLands &8&m----"
+  no-lands: "&cNon hai ancora nessuna land."
+  land-deleted-admin: "&aLand eliminata con successo."
+  bypass-enabled: "&aBypassa protezioni: &aAttivo"
+  bypass-disabled: "&cBypassa protezioni: &cDisattivo"
